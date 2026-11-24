@@ -7,7 +7,7 @@ import { useLang } from "@/lib/i18n";
 import { track } from "@/lib/track";
 import { PhoneIcon, PinIcon, WhatsAppIcon } from "./ui/Icons";
 
-const MAIN_PHONE = "+917871111115";
+const MAIN_PHONE = "+916385072370";
 
 /* Shown after a successful booking (/thank-you?branch=<branch name>).
    Gives the visitor the branch they picked, with one-tap Call, WhatsApp and Directions. */
@@ -22,7 +22,7 @@ export default function ThankYou() {
 
   const phone = b?.p[0] || MAIN_PHONE;
   const branchLabel = b ? bname(b, lang) : "RJR";
-  const wa = `https://wa.me/917871111115?text=${encodeURIComponent(
+  const wa = `https://wa.me/916385072370?text=${encodeURIComponent(
     `Hello, I just booked a consultation${b ? ` at RJR ${b.n}` : ""}. Please confirm.`
   )}`;
   const dirQuery = b ? (b.x ? encodeURIComponent(`RJR Herbal Hospital ${b.n} ${b.a}`) : `${b.la},${b.lo}`) : "";

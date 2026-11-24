@@ -14,12 +14,12 @@ export default function TopBar() {
           {t("Mon - Sun, 9:00 AM - 7:00 PM", "திங்கள் - ஞாயிறு 9:00 AM - 7:00 PM")}
         </span>
         <a
-          href="tel:+917871111115"
+          href="tel:+916385072370"
           onClick={() => track("call_topbar")}
           className="inline-flex items-center gap-2 font-semibold text-white no-underline transition-colors hover:text-gold"
         >
           <PhoneIcon className="h-3.5 w-3.5 text-gold" />
-          {t("Call: 78711 11115", "அழைக்க: 78711 11115")}
+          {t("Call: 63850 72370", "அழைக்க: 63850 72370")}
         </a>
       </div>
     </div>

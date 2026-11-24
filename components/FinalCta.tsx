@@ -33,7 +33,7 @@ export default function FinalCta() {
           >
             {t("Book Your Consultation", "மருத்துவ ஆலோசனையைப் பதிவு செய்யுங்கள்")}
           </a>
-          <a href="tel:+917871111115" onClick={() => track("call_final")} className={btn("lineLight", "lg")}>
+          <a href="tel:+916385072370" onClick={() => track("call_final")} className={btn("lineLight", "lg")}>
             <PhoneIcon className="h-[18px] w-[18px]" />
             {t("Call us", "அழையுங்கள்")}
           </a>

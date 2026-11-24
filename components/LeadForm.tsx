@@ -240,8 +240,8 @@ export default function LeadForm({ variant }: { variant: "hero" | "modal" }) {
           {sendError && (
             <div role="alert" className="mt-3 rounded-xl bg-[#F6E4E1] px-4 py-3 text-center text-[.86rem] font-medium text-red-hover">
               {t("Could not submit right now. Please call us directly: ", "இப்போது பதிவு செய்ய முடியவில்லை. நேரடியாக அழையுங்கள்: ")}
-              <a href="tel:+917871111115" className="font-semibold text-forest underline">
-                78711 11115
+              <a href="tel:+916385072370" className="font-semibold text-forest underline">
+                63850 72370
               </a>
             </div>
           )}
@@ -263,7 +263,7 @@ export default function LeadForm({ variant }: { variant: "hero" | "modal" }) {
           <p className="mt-0 mb-5 text-muted">
             {t("Your branch will call you shortly. Want to speak right now?", "உங்கள் கிளை விரைவில் உங்களை அழைக்கும். உடனே பேச வேண்டுமா?")}
           </p>
-          <a href="tel:+917871111115" onClick={() => track("call_thankyou")} className={btn("forest", "md", "w-full")}>
+          <a href="tel:+916385072370" onClick={() => track("call_thankyou")} className={btn("forest", "md", "w-full")}>
             {t("Call now", "இப்போதே அழையுங்கள்")}
           </a>
         </div>

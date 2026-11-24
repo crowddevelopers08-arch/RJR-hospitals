@@ -38,8 +38,8 @@ export default function Footer() {
                   044 4006 4006
                 </a>
                 <br />
-                <a href="tel:+917871111115" className={linkCls}>
-                  +91 78711 11115
+                <a href="tel:+916385072370" className={linkCls}>
+                  +91 63850 72370
                 </a>
               </span>
             </p>
