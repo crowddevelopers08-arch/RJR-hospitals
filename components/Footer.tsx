@@ -33,8 +33,8 @@ export default function Footer() {
             <p className="m-0 flex items-start gap-3">
               <PhoneIcon className="mt-1 h-[18px] w-[18px] flex-none text-gold" />
               <span>
-                <a href="tel:+916385072370" className={linkCls}>
-                  +91 63850 72370
+                <a href="tel:+919629810039" className={linkCls}>
+                  +91 96298 10039
                 </a>
               </span>
             </p>

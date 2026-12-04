@@ -144,7 +144,7 @@ const SECTIONS: { h: string; body: React.ReactNode }[] = [
       <p>
         RJR Herbal Hospitals, No. 150, Habibulla Road, Near Devar Kalyana Mandabam, T. Nagar, Chennai 600017
         <br />
-        Phone: <a href="tel:+916385072370">+91 63850 72370</a>
+        Phone: <a href="tel:+919629810039">+91 96298 10039</a>
         <br />
         Email: <a href="mailto:care@rjrherbalhospitals.com">care@rjrherbalhospitals.com</a>
       </p>

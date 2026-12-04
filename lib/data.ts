@@ -1,7 +1,7 @@
 /* ================= CONFIG =================
    Leads go through /api/lead → Google Sheets + TeleCRM (keys in .env.local, see .env.example). */
 export const CONFIG = {
-  CENTRAL_PHONE: "+916385072370",
+  CENTRAL_PHONE: "+919629810039",
   IMG: "/images/", // all images are served locally from public/images
 };
 
@@ -58,7 +58,7 @@ export const DOCS: Doctor[] = [
 export type Branch = { n: string; t: string; la: number; lo: number; x?: 1; a: string; p: string[] };
 export const BR: Branch[] = [
   { n: "Ambur", t: "ஆம்பூர்", la: 12.7923, lo: 78.7257, a: "Door No:1, Ground Floor, Anna Nagar, Chennai-Bangalore Highway, near Bajaj Bike Showroom, Ambur 635802", p: ["+919514577711", "04174290066"] },
-  { n: "Chennai - T. Nagar", t: "சென்னை - தி. நகர்", la: 13.0509, lo: 80.2325, a: "No. 150, Habibulla Road, Darmapuram, T. Nagar, Chennai 600017", p: ["+916385072370", "04440064006"] },
+  { n: "Chennai - T. Nagar", t: "சென்னை - தி. நகர்", la: 13.0509, lo: 80.2325, a: "No. 150, Habibulla Road, Darmapuram, T. Nagar, Chennai 600017", p: ["+919629810039", "04440064006"] },
   { n: "Chennai - Urapakkam", t: "சென்னை - ஊரப்பாக்கம்", la: 12.8605, lo: 80.061, x: 1, a: "No. 11, GST Road, near Airtel Store, near Kilambakkam bus stand, Senthil Nagar, Urapakkam, Chennai 603210", p: ["+917092777118"] },
   { n: "Chennai - Arumbakkam", t: "சென்னை - அரும்பாக்கம்", la: 13.072, lo: 80.212, x: 1, a: "No. 376, Poonamallee High Road, opposite Anna Arch, Arumbakkam, Chennai 600106", p: ["+917092777118"] },
   { n: "Coimbatore", t: "கோயம்புத்தூர்", la: 11.0208, lo: 76.9697, a: "No. 624, BSR Complex, Ground Floor, 100 Feet Road, Gandhipuram (landmark: GP Signal), Coimbatore 641012", p: ["+917092077711", "+919677608444", "04224384965"] },
@@ -71,7 +71,7 @@ export const BR: Branch[] = [
   { n: "Karaikudi", t: "காரைக்குடி", la: 10.0835, lo: 78.7684, a: "No. 31/2, Kalanivasal Road, near Apollo Pharmacy, Muthu Meenal Complex, Karaikudi 630002", p: ["+919176277711"] },
   { n: "Karur", t: "கரூர்", la: 10.956, lo: 78.0794, a: "No. 161/A, Aswitha Towers, Dindigul main road, opposite Bharat Petrol Bunk, Thanthonimalai Bus Stop, Karur 639005", p: ["+919514377711", "04324260006"] },
   { n: "Kovilpatti", t: "கோவில்பட்டி", la: 9.1799, lo: 77.8737, a: "No. 64 A, Esther Rani Mahal, near Apollo Pharmacy, G.H Road, Railway Station bus stop, Old Bus Stand, Kovilpatti 628501", p: ["+919087177711", "04632224266"] },
-  { n: "Krishnagiri", t: "கிருஷ்ணகிரி", la: 12.5163, lo: 78.2157, a: "No. 5/318/35, Salem-Bangalore Highway, Salem bypass service road, near NSK Landmark, Apollo Tyres, Krishnagiri 635001", p: ["+916385072370", "+919514955555"] },
+  { n: "Krishnagiri", t: "கிருஷ்ணகிரி", la: 12.5163, lo: 78.2157, a: "No. 5/318/35, Salem-Bangalore Highway, Salem bypass service road, near NSK Landmark, Apollo Tyres, Krishnagiri 635001", p: ["+919629810039", "+919514955555"] },
   { n: "Kumbakonam", t: "கும்பகோணம்", la: 10.9572, lo: 79.3933, a: "No. 285/10, Ground Floor, Krishna Towers, opposite Hero Bike Showroom, Chennai Bypass Road, Chettimandapam, Kumbakonam 612001", p: ["+917449277711", "04352412006"] },
   { n: "Madurai", t: "மதுரை", la: 9.9268, lo: 78.1422, a: "Plot No. 1, next to Sono Scans, Paal Pannai Signal, K K Nagar, Madurai 625020", p: ["+917092177711"] },
   { n: "Marthandam", t: "மார்த்தாண்டம்", la: 8.3018, lo: 77.2209, a: "No. 5-81/2, Pansy Plaza, Market Road, near New Bus Stand and Canara Bank, Marthandam 629165", p: ["+917448977711", "04651205004"] },
@@ -91,7 +91,7 @@ export const BR: Branch[] = [
   { n: "Tiruppur", t: "திருப்பூர்", la: 11.0975, lo: 77.3531, a: "No. 164/487-488, Dharapuram Main Road, Aranmanai Pudur, near Old Bus Stand, opposite Gem Super Market, Tiruppur 641604", p: ["+917092377711", "04214546006"] },
   { n: "Tiruvannamalai", t: "திருவண்ணாமலை", la: 12.2326, lo: 79.0634, a: "No. 73/26, Pay Kopuram Main Road (near Shakthi Theatre), opposite West Gopuram, Tiruvannamalai 606601", p: ["+919092677711", "04175290007"] },
   { n: "Trichy", t: "திருச்சி", la: 10.7941, lo: 78.6805, a: "No. 27, Railway Society Complex, near Central Bus Stand, opposite LKS Mahal, Trichy 620001", p: ["+917449177711", "04312406004"] },
-  { n: "Vellore", t: "வேலூர்", la: 12.9332, lo: 79.1461, a: "Ward 1, Block 3, New Bypass, No. 61/1B2, 1st Floor, SK Tower, Bengaluru-Chennai Highway, Vellore 632004", p: ["+919514955555", "+916385072370"] },
+  { n: "Vellore", t: "வேலூர்", la: 12.9332, lo: 79.1461, a: "Ward 1, Block 3, New Bypass, No. 61/1B2, 1st Floor, SK Tower, Bengaluru-Chennai Highway, Vellore 632004", p: ["+919514955555", "+919629810039"] },
   { n: "Villupuram", t: "விழுப்புரம்", la: 11.931, lo: 79.4835, a: "No. 344, Thamarai Street, Suthagar Nagar, near New Bus Stand, Villupuram 605602", p: ["+917871877711", "04146357682"] },
   { n: "Virudhachalam", t: "விருத்தாசலம்", la: 11.5426, lo: 79.3175, a: "No. 13/1, Ulundur Pettai main road, Pudukuppam, Virudhachalam 606001", p: ["+919514955555"] },
 ];

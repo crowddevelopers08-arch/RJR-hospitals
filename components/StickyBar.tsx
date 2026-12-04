@@ -28,12 +28,12 @@ export default function StickyBar() {
         </div>
 
         <div className="grid w-full grid-cols-[1fr_1fr_1.3fr] gap-2 min-[860px]:w-auto min-[860px]:grid-cols-[auto_auto_auto]">
-          <a href="tel:+916385072370" onClick={() => track("call_sticky")} className={`${linkCls} border-[1.5px] border-solid border-forest bg-transparent text-forest hover:bg-sand`}>
+          <a href="tel:+919629810039" onClick={() => track("call_sticky")} className={`${linkCls} border-[1.5px] border-solid border-forest bg-transparent text-forest hover:bg-sand`}>
             <PhoneIcon className={iconCls} />
             <span>{t("Call", "அழைக்க")}</span>
           </a>
           <a
-            href="https://wa.me/916385072370?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation"
+            href="https://wa.me/919629810039?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation"
             rel="noopener"
             onClick={() => track("whatsapp_sticky")}
             className={`${linkCls} bg-[#1FAF55] text-white hover:bg-[#1A9A4A]`}

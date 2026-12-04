@@ -53,7 +53,7 @@ export const REVIEW_BRANCHES: ReviewBranch[] = [
 export const REVIEW_PREFIX = "review-";
 export const FEEDBACK_PREFIX = "client-feedback-";
 
-const MAIN_PHONE = "+916385072370";
+const MAIN_PHONE = "+919629810039";
 
 /* Positive ratings (this and above) go to Google; lower ones go to the private feedback form */
 export const POSITIVE_MIN = 4;
