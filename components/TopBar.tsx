@@ -11,7 +11,7 @@ export default function TopBar() {
       <div className="wrap flex min-h-9 items-center justify-between gap-3 py-1.5">
         <span className="inline-flex items-center gap-2">
           <ClockIcon className="h-3.5 w-3.5 text-gold" />
-          {t("Mon - Sun, 9:00 AM - 7:00 PM", "திங்கள் - ஞாயிறு 9:00 AM - 7:00 PM")}
+          {t("Mon - Sun, 9:00 AM - 6:00 PM", "திங்கள் - ஞாயிறு 9:00 AM - 6:00 PM")}
         </span>
         <a
           href="tel:+919629810039"

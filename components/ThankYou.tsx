@@ -5,12 +5,12 @@ import { useSearchParams } from "next/navigation";
 import { BR, bname, fmtPhone } from "@/lib/data";
 import { useLang } from "@/lib/i18n";
 import { track } from "@/lib/track";
-import { PhoneIcon, PinIcon, WhatsAppIcon } from "./ui/Icons";
+import { PhoneIcon, PinIcon } from "./ui/Icons";
 
 const MAIN_PHONE = "+919629810039";
 
 /* Shown after a successful booking (/thank-you?branch=<branch name>).
-   Gives the visitor the branch they picked, with one-tap Call, WhatsApp and Directions. */
+   Gives the visitor the branch they picked, with one-tap Call and Directions. */
 export default function ThankYou() {
   const { t, lang } = useLang();
   const qs = useSearchParams();
@@ -22,9 +22,6 @@ export default function ThankYou() {
 
   const phone = b?.p[0] || MAIN_PHONE;
   const branchLabel = b ? bname(b, lang) : "RJR";
-  const wa = `https://wa.me/919629810039?text=${encodeURIComponent(
-    `Hello, I just booked a consultation${b ? ` at RJR ${b.n}` : ""}. Please confirm.`
-  )}`;
   const dirQuery = b ? (b.x ? encodeURIComponent(`RJR Herbal Hospital ${b.n} ${b.a}`) : `${b.la},${b.lo}`) : "";
 
   const btnBase =
@@ -65,20 +62,10 @@ export default function ThankYou() {
               <h2 className="display mt-0 mb-5 text-[1.3rem] text-forest">RJR Herbal Hospitals</h2>
             )}
 
-            <div className={`grid gap-2.5 ${b ? "min-[560px]:grid-cols-3" : "min-[560px]:grid-cols-2"}`}>
+            <div className={`grid gap-2.5 ${b ? "min-[560px]:grid-cols-2" : ""}`}>
               <a href={`tel:${phone}`} onClick={() => track("call_thankyou", { branch: b?.n || "" })} className={`${btnBase} bg-forest text-white hover:bg-forest-dk`}>
                 <PhoneIcon className="h-5 w-5" />
                 {t("Call", "அழைக்க")}
-              </a>
-              <a
-                href={wa}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => track("whatsapp_thankyou", { branch: b?.n || "" })}
-                className={`${btnBase} bg-[#1FAF55] text-white hover:bg-[#1A9A4A]`}
-              >
-                <WhatsAppIcon className="h-5 w-5" />
-                WhatsApp
               </a>
               {b && (
                 <a

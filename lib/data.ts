@@ -100,8 +100,8 @@ export const bname = (b: Branch, lang: Lang) => (lang === "ta" ? b.t : b.n);
 export const fmtPhone = (p: string) => (p.indexOf("+91") === 0 ? "+91 " + p.slice(3, 8) + " " + p.slice(8) : p);
 
 export const UI = {
-  en: { sel: "Select your branch", pick: "Select a branch", empty: "Tap any pin on the map, or choose a branch from the list, to see its address and phone number.", addr: "Address", ph: "Phone", hrs: "Hours", hrsv: "Mon - Sun, 9:00 AM - 7:00 PM", call: "Call", dir: "Get directions", book: "Book at this branch", near: "Find the branch nearest to me", nomap: "The map could not load. Use the branch list instead." },
-  ta: { sel: "உங்கள் கிளையைத் தேர்ந்தெடுக்கவும்", pick: "கிளையைத் தேர்ந்தெடுக்கவும்", empty: "வரைபடத்தில் உள்ள ஏதேனும் ஒரு குறியைத் தொடவும், அல்லது பட்டியலிலிருந்து கிளையைத் தேர்ந்தெடுக்கவும்; முகவரியும் தொலைபேசி எண்ணும் தெரியும்.", addr: "முகவரி", ph: "தொலைபேசி", hrs: "நேரம்", hrsv: "திங்கள் - ஞாயிறு, 9:00 AM - 7:00 PM", call: "அழைக்க", dir: "வழி காட்டு", book: "இந்தக் கிளையில் முன்பதிவு", near: "எனக்கு அருகிலுள்ள கிளையைக் காட்டு", nomap: "வரைபடம் ஏற்றப்படவில்லை. பட்டியலைப் பயன்படுத்தவும்." },
+  en: { sel: "Select your branch", pick: "Select a branch", empty: "Tap any pin on the map, or choose a branch from the list, to see its address and phone number.", addr: "Address", ph: "Phone", hrs: "Hours", hrsv: "Mon - Sun, 9:00 AM - 6:00 PM", call: "Call", dir: "Get directions", book: "Book at this branch", near: "Find the branch nearest to me", nomap: "The map could not load. Use the branch list instead." },
+  ta: { sel: "உங்கள் கிளையைத் தேர்ந்தெடுக்கவும்", pick: "கிளையைத் தேர்ந்தெடுக்கவும்", empty: "வரைபடத்தில் உள்ள ஏதேனும் ஒரு குறியைத் தொடவும், அல்லது பட்டியலிலிருந்து கிளையைத் தேர்ந்தெடுக்கவும்; முகவரியும் தொலைபேசி எண்ணும் தெரியும்.", addr: "முகவரி", ph: "தொலைபேசி", hrs: "நேரம்", hrsv: "திங்கள் - ஞாயிறு, 9:00 AM - 6:00 PM", call: "அழைக்க", dir: "வழி காட்டு", book: "இந்தக் கிளையில் முன்பதிவு", near: "எனக்கு அருகிலுள்ள கிளையைக் காட்டு", nomap: "வரைபடம் ஏற்றப்படவில்லை. பட்டியலைப் பயன்படுத்தவும்." },
 };
 
 /* Simplified outline of Tamil Nadu used as the illustrated map (no internet tiles needed) */
